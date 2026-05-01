@@ -1,5 +1,5 @@
 import streamlit as st
-
+import requests
 import numpy as np
 import pandas as pd
 
@@ -37,3 +37,8 @@ columns[0].write(get_data())
 
 columns[1].write("Cached dataframe")
 columns[1].write(get_cached_data())
+
+
+st.markdown("""# This is a header
+## This is a sub header
+This is text""")
